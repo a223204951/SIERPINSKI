@@ -1,0 +1,19 @@
+# ₊ ‧ . ° . ⋆ Triángulo de Sierpinski — Juego del Caos ⋆ . ° . ₊
+#
+# Este proyecto usa únicamente la librería estándar de Python.
+# No se requiere instalar ningún paquete externo con pip.
+#
+# ☆ Requisito del sistema:
+#   Python >= 3.8
+#
+# ☆ Módulos utilizados (incluidos en Python estándar):
+#   tkinter  —   interfaz gráfica de escritorio
+#   random   —   generación del dado virtual (números aleatorios)
+#   math     —   cálculos geométricos
+#
+# ------------------------------------------------------------
+# ☆ Si usas Linux y tkinter no está disponible, instálalo con:
+#    Ubuntu/Debian:    sudo apt-get install python3-tk
+#    Fedora:           sudo dnf install python3-tkinter
+#    Arch:             sudo pacman -S tk
+# ------------------------------------------------------------
